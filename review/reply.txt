@@ -1,0 +1,41 @@
+Hello,
+
+Thank you for reviewing Fuji Drive. Here is the information you asked for.
+
+1. Screen recording
+Attached. It was recorded on a physical iPhone 15 Plus with the latest iOS version, running the submitted build. It starts on the Home Screen with launching the app and shows the start menu, free driving, the garage, a complete race, the map, the start of a delivery job, a home, the settings, and the credits with the licence texts. The app has no account registration or login ("Account" in Settings only holds the player name used in the game), no user-generated content that is shared with others, and no paid content.
+
+2. Purpose and audience
+Fuji Drive is a single-player driving game for casual players aged 13 and up who enjoy relaxed driving and arcade racing. Players explore a fictional, Japanese-inspired island, enter races, drift, and take taxi and delivery jobs. It offers a calm open-world drive that can be played in short sessions, offline, and without adverts or payments.
+
+3. How to use the main features
+No login or sample files are needed.
+- Open the app, choose a character and a name, and follow the short opening.
+- Tap DRIVE. Steer with the wheel on the left. The pedals on the right accelerate and brake. The sides can be swapped in Settings, as in the recording.
+- Drive into a beam of light to start a race, stunt or job. New ones open as the player earns stars.
+- The menu also holds the garage, achievements and settings. Settings has the privacy policy, support link and credits.
+
+4. External services
+The app uses no third-party online services: no analytics, advertising, payment, authentication or AI services. Progress is saved on the device and, if the player uses iCloud, in the player's own iCloud key-value storage. We cannot see that data. The game is built with the Unity engine.
+
+5. Regional differences
+None. Features and content are the same in every region where the app is available. The app is in English.
+
+6. Regulated industry and third-party material
+The app is not in a regulated industry. It uses third-party art, sound and fonts under licences that allow use in a commercial game. The credits and licence texts are in the app under Settings > Credits.
+- City buildings and some of the cars: "Japanese Otaku City" by ZENRIN CO., LTD., from the Unity Asset Store, MIT Licence as stated in the publisher's description (https://assetstore.unity.com/packages/3d/environments/urban/japanese-otaku-city-20359); screenshot attached
+- Pagoda: "Pagoda Architecture" by Tanuki Digital, Unity Asset Store licence
+- Character art: "Everyday Life" by DadddyDarko and "Female Hero" by Elie Studio, both licensed for commercial games
+- Building photos: ambientCG, CC0
+- Music: MintoDog, CC0
+- Sounds: Tom Haigh and Mike Koenig, CC BY 3.0; Corsica_S, jasinski and Ylmir, CC0
+- Fonts (including Inter and Zen Kaku Gothic New): SIL Open Font License 1.1
+- The other vehicles are our own designs
+
+The game is not affiliated with any car maker, and its car names are invented.
+
+7. In-App Purchases
+None. The app is free. The money in the game is earned only by playing and cannot be bought.
+
+Kind regards,
+Tarun Jakkuva
